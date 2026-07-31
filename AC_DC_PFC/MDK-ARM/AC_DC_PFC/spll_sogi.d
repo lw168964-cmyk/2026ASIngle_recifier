@@ -1,0 +1,11 @@
+ac_dc_pfc\spll_sogi.o: ..\Mycode\spll_sogi.c
+ac_dc_pfc\spll_sogi.o: ..\Mycode\spll_sogi.h
+ac_dc_pfc\spll_sogi.o: D:\keil5\ARM\ARMCC\Bin\..\include\math.h
+ac_dc_pfc\spll_sogi.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdio.h
+ac_dc_pfc\spll_sogi.o: ../Middlewares/ST/ARM/DSP/Inc/arm_math.h
+ac_dc_pfc\spll_sogi.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+ac_dc_pfc\spll_sogi.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+ac_dc_pfc\spll_sogi.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+ac_dc_pfc\spll_sogi.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+ac_dc_pfc\spll_sogi.o: D:\keil5\ARM\ARMCC\Bin\..\include\float.h
+ac_dc_pfc\spll_sogi.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
